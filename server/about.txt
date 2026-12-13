@@ -1,0 +1,2 @@
+server: BrightBooks web server
+Admin: Nayanthi Weerasuriya

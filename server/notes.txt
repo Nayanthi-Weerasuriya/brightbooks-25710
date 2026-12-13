@@ -1,0 +1,6 @@
+This Debian server hosts the internal web status page for BrightBooks in Kandy.
+It serves 8 bookshop staff members with quick access to internal updates via nginx.
+The server stores book inventory lists and protected configuration files.
+It runs automated Bash scripts to check server identity and plan storage capacity.
+Automated scripts also monitor disk usage and trigger warnings when space runs low.
+A dialy health report script logs system status, uptime, and file counts.
